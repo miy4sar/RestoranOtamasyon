@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RestoranOtamasyon": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
